@@ -64,7 +64,9 @@ class BudgetEnforcer:
         return None
 ```
 
-You call `check()` after every turn, before the next API call. The harness owns the stop decision; the model is just one input to it. Use the advisory `task_budget` for graceful wind-down (the agent finishes its last action cleanly), and use the harness counter as the structural guarantee that nothing escapes.
+You call `check()` after every turn, before the next API call. The harness owns the stop decision; the model is just one input to it. Use the advisory `task_budget` for graceful wind-down (the agent finishes its last action cleanly), and use the harness counter to prevent the next model call.
+
+A wall-clock cap on the agent does not necessarily cap an external resource's lifetime or cost. For example, Cloudbrowser meters running browser-hours separately from CDP connections; closing the automation client does not stop runtime, and the default idle timer waits for five minutes without an actual connection.[^9] For a tool that provisions a browser or another independently metered resource, track the resource ID, ownership, and cleanup deadline when you acquire it. On cancellation, stop or pause the resource the run owns and check its terminal or paused state; put failed cleanup into an explicit reconciliation queue rather than reporting the resource as stopped.
 
 ## Kill switches and circuit breakers (orthogonal, both required)
 
@@ -173,3 +175,5 @@ Google Jules is the production proof point. It clones a GitHub repository into a
 [^7]: OpenAI, "Background mode," OpenAI API docs, accessed June 2026. https://platform.openai.com/docs/guides/async-requests
 
 [^8]: Google, "Jules: an autonomous AI coding agent," Google Blog, August 2025. https://blog.google/technology/google-labs/jules/
+
+[^9]: Cloudbrowser, "Usage & billing," official documentation, accessed December 2026. https://cloudbrowser.tv/docs/billing
