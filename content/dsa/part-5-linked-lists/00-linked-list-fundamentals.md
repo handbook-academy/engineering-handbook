@@ -399,6 +399,6 @@ Skip lists and unrolled linked lists are real data structures that show up in Re
 
 [^7]: LeetCode 1290, "Convert Binary Number in a Linked List to Integer," [leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/).
 
-[^8]: William Pugh, "Skip Lists: A Probabilistic Alternative to Balanced Trees," CACM 33(6), June 1990, pp. 668-676. Pugh's original skip-list paper at [15721.courses.cs.cmu.edu](https://15721.courses.cs.cmu.edu/spring2018/papers/08-oltpindexes1/pugh-skiplists-cacm1990.pdf).
+[^8]: William Pugh, "Skip Lists: A Probabilistic Alternative to Balanced Trees," CACM 33(6), June 1990, pp. 668-676. Pugh's original skip-list paper at [ACM Digital Library](https://dl.acm.org/doi/10.1145/78973.78977).
 
 [^9]: Go documentation, "Effective Go," [go.dev/doc/effective_go#pointers_vs_values](https://go.dev/doc/effective_go#pointers_vs_values)

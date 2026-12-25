@@ -245,6 +245,6 @@ There is no canonical Hard for this chapter, and that's an honest gap, not a cur
 
 [^4]: R. Sedgewick, *Algorithms in Java, Part 5: Graph Algorithms*, 3rd ed., Addison Wesley, 2004, pp. 109–111 (DFS-based bipartite test). Cited via the LC discuss reference template "Graph coloring using BFS," <https://leetcode.com/discuss/interview-question/1992272/graph-coloring-using-bfs>.
 
-[^5]: P.-Y. Chen (walkccc), *LeetCode Solutions* — LC 886 reference, <https://walkccc.me/LeetCode/problems/0886/>.
+[^5]: P.-Y. Chen (walkccc), *LeetCode Solutions*, LC 886 reference, <https://walkccc.me/LeetCode/problems/886/>.
 
 [^6]: Wikipedia contributors, "Brooks' theorem," <https://en.wikipedia.org/wiki/Brooks%27_theorem>.

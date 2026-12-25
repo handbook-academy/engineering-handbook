@@ -113,7 +113,7 @@ A1 and A2 are mirror images; the only structural difference is the direction of 
 
 [^2]: webcoderspeed, "Sliding Window Maximum (LeetCode 239)." https://webcoderspeed.com/blog/dsa-arrays-strings/77-sliding-window-maximum
 
-[^3]: walkccc, "LeetCode 862." https://walkccc.me/LeetCode/problems/0862/
+[^3]: walkccc, "LeetCode 862." https://walkccc.me/LeetCode/problems/862/
 
 [^4]: Stack Overflow, "Why is the deque solution to Sliding Window Maximum O(n) not O(nk)?" https://stackoverflow.com/questions/53094476
 

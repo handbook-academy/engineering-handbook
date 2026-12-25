@@ -13,7 +13,7 @@ prerequisites:
 tags:
   - ml-systems
 date_created: 2026-04-29
-date_updated: 2026-05-11
+date_updated: 2026-12-25
 technologies:
   - Kafka
   - Faiss
@@ -121,7 +121,7 @@ The recommendation endpoint accepts context (device type, time of day, location)
 -- User features (Feature Store - online: Redis, offline: Parquet/Hive)
 key: user:{user_id}
 value: {
-  embedding_128d: float[128],       -- from user tower, refreshed daily
+  embedding_128d: float[128],       -- daily fallback, not the live ANN query
   recent_items_50: list<item_id>,   -- streaming, updated per interaction
   demographics: {age_bucket, country, device},
   long_term_prefs: float[64]        -- batch, refreshed weekly
@@ -176,8 +176,8 @@ flowchart LR
     Client[Client] --> LB[Load Balancer]
     LB --> API[Rec Service]
     API --> Ctx[Context Builder]
-    Ctx --> FS[(Feature Store<br/>Redis)]
-    Ctx --> UT[User Tower<br/>online inference]
+    Ctx -->|"fetch by user ID"| FS[(Feature Store<br/>Redis)]
+    FS -->|"user features"| UT[User Tower<br/>online inference]
     UT --> ANN[(ANN Index<br/>FAISS)]
     ANN -->|"~1,000 candidates"| Merge[Candidate Merger]
     Ctx --> Trend[Trending Pool]
@@ -220,23 +220,21 @@ sequenceDiagram
     participant FS as Feature Store
     participant Rank as Ranker
     Client->>API: GET /recommendations (t=0)
-    API->>UT: compute user_vec (t=5ms)
-    par retrieval + feature fetch
-        UT->>ANN: query top-1000 (t=10ms)
-        ANN-->>API: 1000 candidate IDs (t=40ms)
-    and
-        API->>FS: get_online_features(user_id) (t=10ms)
-        FS-->>API: feature dict (t=35ms)
-    end
-    API->>FS: get_item_features(1000 items) (t=45ms)
-    FS-->>API: item features (t=80ms)
-    API->>Rank: score 1000 candidates (t=85ms)
-    Rank-->>API: scored + sorted (t=170ms)
+    API->>FS: get_online_features(user_id) (t=10ms)
+    FS-->>API: user features (t=35ms)
+    API->>UT: encode(user_features) (t=35ms)
+    UT-->>API: user_vec (t=40ms)
+    API->>ANN: query top-1000 with user_vec (t=40ms)
+    ANN-->>API: 1000 candidate IDs (t=48ms)
+    API->>FS: get_item_features(candidate_ids) (t=50ms)
+    FS-->>API: item features (t=75ms)
+    API->>Rank: score candidates with user and item features (t=80ms)
+    Rank-->>API: scored + sorted (t=165ms)
     API->>API: diversity + explore rerank (t=180ms)
     API-->>Client: top 50 ordered (t=195ms)
 ```
 
-*The 200 ms budget splits roughly: 40 ms retrieval, 40 ms feature fetch (parallel), 85 ms ranking, 15 ms reranking. Retrieval and feature fetch run in parallel to keep tails in check.*
+*In this example, the user tower needs the features that arrive at 35 ms. It takes 5 ms to compute the query vector, then the ANN lookup takes 8 ms. The service can fetch item features only once it has the candidate IDs. Independent sources such as the trending pool can run in parallel with this path. The response arrives at 195 ms, leaving 5 ms of the 200 ms budget.*
 
 The key engineering decision from the YouTube paper: train on implicit feedback (watches) with negative sampling over the entire corpus, not just impressed items. This matches the serving distribution where retrieval considers all items, not just previously shown ones[^1].
 

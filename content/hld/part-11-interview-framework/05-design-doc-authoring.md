@@ -302,7 +302,7 @@ The Context section should name the forces: why MongoDB is no longer sufficient 
 
 ## Further Reading
 
-- [Documenting Architecture Decisions (Nygard, 2011)](https://web.archive.org/web/20241019152849/https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions) - The original ADR essay; 1,200 words that changed how teams record decisions. Read this first.
+- [Documenting Architecture Decisions (Nygard, 2011)](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) - Start with the original essay on recording the context, decision and consequences of an architectural choice.
 - [Design Docs at Google (Malte Ubl, 2020)](https://www.industrialempathy.com/posts/design-docs-at-google/) - The most cited single source on modern design-doc practice; covers sections, anti-patterns, and review culture.
 - [RFD 1: Requests for Discussion (Oxide Computer, 2020)](https://oxide.computer/blog/rfd-1-requests-for-discussion/) - One of the clearest modern RFC processes on the open web; includes tooling, states, and cultural norms.
 - [Engineering Planning with RFCs, Design Documents and ADRs (Gergely Orosz, 2022)](https://newsletter.pragmaticengineer.com/p/rfcs-and-design-docs) - How Uber's doc process evolved from DUCK to tiered ERDs at 2,000+ engineers.
@@ -355,7 +355,7 @@ The Context section should name the forces: why MongoDB is no longer sufficient 
 [^2]: Celal Ziftci and Ben Greenberg, "Improving Design Reviews at Google", IEEE/ACM International Conference on Automated Software Engineering, 2023. https://research.google/pubs/improving-design-reviews-at-google/
 [^3]: Gergely Orosz, "Engineering Planning with RFCs, Design Documents and ADRs", The Pragmatic Engineer Newsletter, June 21, 2022. https://newsletter.pragmaticengineer.com/p/rfcs-and-design-docs
 [^4]: Ryan Madden, "Things I Learned at Google: Design Docs", September 4, 2024. https://ryanmadden.net/things-i-learned-at-google-design-docs/
-[^5]: Michael Nygard, "Documenting Architecture Decisions", Cognitect blog, November 15, 2011. https://web.archive.org/web/20241019152849/https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions
+[^5]: Michael Nygard, "Documenting Architecture Decisions", Cognitect blog, November 15, 2011. https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions
 [^6]: Nat Pryce, `npryce/adr-tools`. https://github.com/npryce/adr-tools
 [^7]: Olaf Zimmermann, "The Markdown ADR (MADR) Template Explained and Distilled", November 22, 2022. https://ozimmer.ch/practices/2022/11/22/MADRTemplatePrimer.html
 [^8]: Microsoft, "Maintain an architecture decision record (ADR)", Azure Well-Architected Framework. https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record

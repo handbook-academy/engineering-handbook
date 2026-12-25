@@ -551,7 +551,7 @@ A: S3 returns 503 Slow Down errors. Mitigations: (1) Origin Shield coalesces dup
 
 [^6]: CNBC, "Instagram surpasses 2 billion monthly users", December 2021. https://www.cnbc.com/2021/12/14/instagram-surpasses-2-billion-monthly-users.html (historical; Instagram reached 3B MAU by Q3 2025 [^24])
 
-[^7]: Sujeet Jaiswal, "Facebook TAO: The Social Graph's Distributed Cache" (summary of TAO paper Bronson et al ATC 2013). https://sujeet.pro/articles/facebook-tao-social-graph
+[^7]: Sujeet Jaiswal, "Facebook TAO: The Social Graph's Distributed Cache" (summary of TAO paper Bronson et al ATC 2013). https://projects.sujeet.pro/legacy-personal-site/v5/articles/facebook-tao-social-graph
 
 [^8]: AWS, "Amazon S3 Intelligent-Tiering Storage Class". https://aws.amazon.com/s3/storage-classes/intelligent-tiering/
 
