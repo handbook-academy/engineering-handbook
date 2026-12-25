@@ -23,6 +23,15 @@ timeout = 30
 # User-Agent for requests (avoids 403s from some servers).
 user_agent = "lychee-action/Engineering-Handbook-CI (+https://github.com/handbook-academy/engineering-handbook)"
 
+# Springer Nature returns 503s to CI, including after DOI redirects.
+# Check the same work's DOI registration in Crossref. Readers still get
+# the original publisher link. Non-article URLs use the usual HTTP check.
+remap = [
+  '^https://www\.nature\.com/articles/([a-zA-Z0-9.-]+)$ https://api.crossref.org/works/10.1038/$1',
+  '^https://link\.springer\.com/(?:article|chapter|doi)/(10\.(?:1007|1023)/[^?#]+)$ https://api.crossref.org/works/$1',
+  '^https://doi\.org/(10\.(?:1007|1023)/[^?#]+)$ https://api.crossref.org/works/$1',
+]
+
 # Exclude known-finicky domains where heuristic validation is unreliable.
 exclude = [
   # LinkedIn blocks unauthenticated HEAD requests
@@ -52,3 +61,8 @@ exclude = [
 
 # Don't check mail links.
 include_mail = false
+
+# Keep requests within the public metadata service's concurrency limit.
+[hosts."api.crossref.org"]
+concurrency = 1
+request_interval = "1s"

@@ -150,7 +150,7 @@ One problem per main strategy. Each surfaces a single property of the workload t
 
 [^4]: Okasaki, *Purely Functional Data Structures*, CMU-CS-96-177 thesis, 1996; Cambridge University Press, 1998.
 
-[^5]: Stroustrup, "Are lists evil?" https://www.stroustrup.com/bs_faq.html#list
+[^5]: Stroustrup, "Are lists evil?" https://stroustrup.com/bs_faq.html#list
 
 [^6]: Cormen, Leiserson, Rivest, Stein, *Introduction to Algorithms*, 4th ed., Ch. 17.
 
