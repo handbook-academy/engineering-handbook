@@ -392,7 +392,7 @@ If the question is "how many edges to add to connect everything?" or "what's the
 
 [^5]: Cormen T. H., Leiserson C. E., Rivest R. L., Stein C., *Introduction to Algorithms*, 4th ed., MIT Press, 2022, chapter 20 "Elementary Graph Algorithms," sections 20.2 (BFS, linear-time analysis) and 20.3 (DFS, Θ(V+E) analysis).
 
-[^6]: Hopcroft J. E., Tarjan R. E., "Efficient algorithms for graph manipulation," *Communications of the ACM*, 16(6):372-378, 1973. The original linear-time DFS-based decomposition of a graph into connected components. Stanford preprint at <http://i.stanford.edu/TR/CS-TR-71-207.html>.
+[^6]: Hopcroft J. E., Tarjan R. E., "Efficient algorithms for graph manipulation," *Communications of the ACM*, 16(6):372-378, 1973. The original linear-time DFS-based decomposition of a graph into connected components. <https://dl.acm.org/doi/10.1145/362248.362272>.
 
 [^7]: Sedgewick R., Wayne K., `CC.java` API documentation, *Algorithms, 4th edition*, <https://algs4.cs.princeton.edu/code/javadoc/edu/princeton/cs/algs4/CC.html>.
 
