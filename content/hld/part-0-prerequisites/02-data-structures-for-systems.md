@@ -301,7 +301,7 @@ This exercise composes four structures: Bloom filter (existence check), LSM-tree
 - [How Discord Stores Trillions of Messages](https://discord.com/blog/how-discord-stores-trillions-of-messages) - Bo Ingram, 2023. Full migration numbers and the request-coalescing pattern that tamed hot partitions.
 - [RocksDB Tuning Guide](https://github.com/facebook/rocksdb/wiki/RocksDB-Tuning-Guide) - Facebook. The canonical production LSM tuning reference; covers write amplification, compaction strategies, and Bloom filter sizing.
 - [Space/Time Trade-offs in Hash Coding with Allowable Errors](https://dl.acm.org/doi/10.1145/362686.362692) - Bloom, 1970. The original Bloom filter paper; surprisingly readable at 10 pages.
-- [Skip Lists: A Probabilistic Alternative to Balanced Trees](https://homepage.cs.uiowa.edu/~ghosh/skip.pdf) - Pugh, 1990. The paper Redis cites in its source code comments.
+- [Skip Lists: A Probabilistic Alternative to Balanced Trees](https://dl.acm.org/doi/10.1145/78973.78977) - Pugh, 1990. The paper Redis cites in its source code comments.
 - [The Log-Structured Merge-Tree](https://www.cs.umb.edu/~poneil/lsmtree.pdf) - O'Neil et al., 1996. The original LSM-tree paper; read alongside DDIA Chapter 3 for modern context.
 - [Designing Data-Intensive Applications, Ch. 3](https://dataintensive.net/) - Kleppmann. The best single chapter on B-tree vs LSM-tree trade-offs with production examples.
 
@@ -343,7 +343,7 @@ This exercise composes four structures: Bloom filter (existence check), LSM-tree
 [^8]: Facebook, "RocksDB Bloom Filter" wiki. https://github.com/facebook/rocksdb/wiki/RocksDB-Bloom-Filter
 [^9]: Apache Cassandra documentation, "Bloom Filters" (default `bloom_filter_fp_chance`). https://cassandra.apache.org/doc/stable/cassandra/managing/operating/bloom_filters.html
 [^10]: Fan, Andersen, Kaminsky, Mitzenmacher, "Cuckoo Filter: Practically Better Than Bloom", CoNEXT 2014. https://www.cs.cmu.edu/~binfan/papers/conext14_cuckoofilter.pdf
-[^11]: Pugh, "Skip Lists: A Probabilistic Alternative to Balanced Trees", CACM 1990. https://homepage.cs.uiowa.edu/~ghosh/skip.pdf
+[^11]: Pugh, "Skip Lists: A Probabilistic Alternative to Balanced Trees", CACM 1990. https://dl.acm.org/doi/10.1145/78973.78977
 [^12]: Redis source, `src/t_zset.c` (sorted set implementation). https://github.com/redis/redis/blob/unstable/src/t_zset.c
 [^13]: Dean and Ghemawat, "LevelDB documentation index". https://github.com/google/leveldb/blob/main/doc/index.md
 [^14]: "Consistent Hashing: The Algorithm Behind Every Scalable Distributed System". https://backendbytes.com/articles/consistent-hashing-guide/

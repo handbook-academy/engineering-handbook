@@ -300,4 +300,4 @@ What you're trading: the `O(n log n)` algorithm gives up the clean predecessor-p
 
 [^4]: Fredman, Michael L. (1975), "On computing the length of longest increasing subsequences," *Discrete Mathematics*, vol.
 
-[^5]: walkccc, *LeetCode Solutions*, problem 673 (Number of Longest Increasing Subsequence). The two-branch update with the explicit `elif length[j] + 1 == length[i]` accumulator is documented as the most common LC 673 bug. <https://walkccc.me/LeetCode/problems/0673/>.
+[^5]: walkccc, *LeetCode Solutions*, problem 673 (Number of Longest Increasing Subsequence). The two-branch update with the explicit `elif length[j] + 1 == length[i]` accumulator is documented as the most common LC 673 bug. <https://walkccc.me/LeetCode/problems/673/>.

@@ -253,7 +253,7 @@ flowchart LR
 - [Clarified CQRS](http://udidahan.com/2009/12/09/clarified-cqrs/) by Udi Dahan - The 2009 essay that separates CQRS from event sourcing and from SOA; essential for avoiding conflation.
 - [CQRS Pattern - Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs) - Microsoft's reference guide with example code, trade-off tables, and implementation guidance for both mild and strong forms.
 - [CQRS and Stream Processing](https://streamkap.com/resources-and-guides/cqrs-stream-processing/) by Streamkap - Concrete pipeline patterns with CDC and Flink; shows how to build projections with streaming SQL.
-- [GitHub: Scaling MySQL from One Database to 1,200+ Hosts](https://sujeet.pro/articles/github-mysql-migration) - Deep dive into GitHub's schema-domain partitioning, freno throttling, and read/write separation at scale.
+- [GitHub: Scaling MySQL from One Database to 1,200+ Hosts](https://projects.sujeet.pro/legacy-personal-site/v5/articles/github-mysql-migration) - Deep dive into GitHub's schema-domain partitioning, freno throttling, and read/write separation at scale.
 - [Scaling Event Sourcing for Netflix Downloads, Episode 2](https://netflixtechblog.com/scaling-event-sourcing-for-netflix-downloads-episode-2-ce1b54d46eec) - Netflix's production CQRS + ES system for downloads licensing; shows the pattern in a regulated domain.
 - [An introduction to Monzo's data stack](https://monzo.com/blog/2021/10/14/an-introduction-to-monzos-data-stack) - Monzo's event-firehose to BigQuery projection pipeline; strong CQRS at organizational scale with centralized data management via Kafka, NSQ, and dbt.
 
@@ -295,7 +295,7 @@ flowchart LR
 ## References
 
 [^1]: Martin Fowler, "CQRS", July 14 2011. https://martinfowler.com/bliki/CQRS.html
-[^2]: Sujeet Jaiswal, "GitHub: Scaling MySQL from One Database to 1,200+ Hosts", sujeet.pro, April 21 2026. https://sujeet.pro/articles/github-mysql-migration
+[^2]: Sujeet Jaiswal, "GitHub: Scaling MySQL from One Database to 1,200+ Hosts", sujeet.pro, April 21 2026. https://projects.sujeet.pro/legacy-personal-site/v5/articles/github-mysql-migration
 [^3]: Greg Young, "CQRS is not an Architecture", September 9 2012. https://gregfyoung.wordpress.com/2012/09/09/cqrs-is-not-an-architecture/
 [^4]: Microsoft, "CQRS Pattern - Azure Architecture Center", updated February 2025. https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs
 [^5]: Vitess docs, "Read Query Load Balancing". https://vitess.io/docs/user-guides/configuration-advanced/query-load-balancing/

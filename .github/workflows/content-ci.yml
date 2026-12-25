@@ -37,7 +37,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
-      - uses: DavidAnson/markdownlint-cli2-action@v24.1.0
+      - uses: DavidAnson/markdownlint-cli2-action@v24.2.0
         with:
           globs: |
             content/**/*.md
@@ -83,16 +83,29 @@ jobs:
           key: cache-lychee-${{ github.sha }}
           restore-keys: cache-lychee-
       - uses: lycheeverse/lychee-action@v2
+        id: scan
         with:
-          args: >
-            --config lychee.toml
-            --cache
-            --max-cache-age 7d
-            --no-progress
-            content
-          fail: true
+          args: --config lychee.toml --no-progress content
+          # The next step enforces the final exit code and reports the last scan.
+          fail: false
+          jobSummary: false
+      - name: Recheck unavailable links and enforce the final result
         env:
+          SCAN_STATUS: ${{ steps.scan.outputs.exit_code }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          status="$SCAN_STATUS"
+          for delay in 5 15; do
+            # Exit 2 means lychee found broken links. Other failures are fatal.
+            if [ "$status" != 2 ]; then break; fi
+            sleep "$delay"
+            status=0
+            lychee --config lychee.toml --no-progress --format markdown \
+              --output lychee/out.md content || status=$?
+          done
+          test -s lychee/out.md
+          cat lychee/out.md >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
 
   citation-integrity:
     name: Citation integrity

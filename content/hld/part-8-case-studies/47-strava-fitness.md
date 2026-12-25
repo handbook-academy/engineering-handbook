@@ -545,6 +545,6 @@ A: The original C pipeline read one S3 object per activity, which became untenab
 
 [^23]: Kevin Bunarjo (Strava Engineering), "Implementing Beacon on Apple Watch", September 2019. https://medium.com/strava-engineering/implementing-beacon-on-apple-watch-4434dbb46fdb
 
-[^24]: Garmin Connect Developer Program, "Activity API" overview. https://developer.garmin.com/gc-developer-program/activity-api/
+[^24]: Garmin Connect Developer Program, "Activity API" overview. https://developer.garmin.com/gc-developer-program/enterprise/activity-api/
 
 [^25]: Apple Developer, "enableBackgroundDelivery(for:frequency:withCompletion:)" (HealthKit background delivery frequency). https://developer.apple.com/documentation/healthkit/hkhealthstore/1614175-enablebackgrounddelivery

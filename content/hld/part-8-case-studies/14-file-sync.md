@@ -558,7 +558,7 @@ A: Clients broadcast UDP on port 17500 announcing supported namespaces. Peers wi
 
 [^19]: MIT 6.824 Lecture Notes, "Consistency with Timestamps / Version Vectors," 2006. https://pdos.csail.mit.edu/archive/6.824-2006/notes/l10.txt
 
-[^20]: Sujeet Jaiswal, "Dropbox Magic Pocket: Building Exabyte-Scale Blob Storage," 2024. https://sujeet.pro/articles/dropbox-magic-pocket
+[^20]: Sujeet Jaiswal, "Dropbox Magic Pocket: Building Exabyte-Scale Blob Storage," 2024. https://projects.sujeet.pro/legacy-personal-site/v5/articles/dropbox-magic-pocket
 
 [^21]: Dropbox, Inc., Form S-1 Registration Statement, SEC Filing, February 23, 2018. https://www.sec.gov/Archives/edgar/data/1467623/000119312518055809/d451946ds1.htm
 

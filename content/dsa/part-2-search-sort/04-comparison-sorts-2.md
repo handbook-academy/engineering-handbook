@@ -280,6 +280,6 @@ The next chapter, [Heap sort and the n log n lower bound](./05-heap-sort.md), pr
 
 [^7]: Jon L. Bentley and M. Douglas McIlroy, "Engineering a Sort Function," *Software: Practice and Experience*, 23(11):1249-1265, 1993.
 
-[^8]: Stijn de Gouw, Jurriaan Rot, Frank S. de Boer, Richard Bubel, Reiner Hähnle, "OpenJDK's `java.utils.Collection.sort()` is broken: The good, the bad and the worst case," CAV 2015. Companion bug tracker entry: <https://bugs.python.org/issue23515>.
+[^8]: Stijn de Gouw, Jurriaan Rot, Frank S. de Boer, Richard Bubel, Reiner Hähnle, "OpenJDK's `java.utils.Collection.sort()` is broken: The good, the bad and the worst case," CAV 2015. Companion bug tracker entry: <https://github.com/python/cpython/issues/67703>.
 
 [^9]: Vladimir Yaroslavskiy, "Dual-Pivot Quicksort," 2009. Detailed analysis: Sebastian Wild and Markus Nebel, "Average case analysis of Java 7's dual pivot quicksort," European Symposium on Algorithms, 2012, <https://arxiv.org/abs/1310.7409>.

@@ -168,7 +168,7 @@ flowchart TD
 - [CQRS (Martin Fowler, 2011)](https://www.martinfowler.com/bliki/CQRS.html): the definitive short overview of command-query separation and the explicit "use with caution" warning.
 - [When to Denormalize: Performance vs Integrity Trade-offs](https://www.kindatechnical.com/postgresql/when-to-denormalize-performance-vs-integrity-trade-offs.html): concrete Postgres techniques, precomputed aggregates, snapshotting, materialized views, redundant columns.
 - [Riverbed: Optimizing Data Access at Airbnb's Scale (Airbnb Engineering, 2024)](https://medium.com/airbnb-engineering/riverbed-optimizing-data-access-at-airbnbs-scale-c37ecf6456d9): a production Lambda-architecture framework for maintaining denormalized read stores from normalized sources.
-- [Further Normalization of the Data Base Relational Model (Codd, 1971)](https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1971b-further-normalization-of-the-data-base-relational-model/): the primary source defining 2NF and 3NF; read for historical context on why redundancy elimination mattered.
+- [Further Normalization of the Data Base Relational Model (Codd, 1971)](https://apollo.inf.upol.cz/~urbanec/teaching/2021/data2/files/codd2.pdf) defines 2NF and 3NF and explains the problems that redundant data can cause.
 
 ## Flashcards
 
@@ -226,7 +226,7 @@ A: A normalized OLTP database as the source of truth, with CDC (Debezium, Kafka 
 [^1]: Martin Fowler, "CQRS", 14 July 2011. https://www.martinfowler.com/bliki/CQRS.html
 [^2]: "Riverbed: Optimizing Data Access at Airbnb's Scale", Airbnb Engineering, 2024. https://medium.com/airbnb-engineering/riverbed-optimizing-data-access-at-airbnbs-scale-c37ecf6456d9
 [^3]: E. F. Codd, "A Relational Model of Data for Large Shared Data Banks", Communications of the ACM, June 1970. https://dl.acm.org/doi/10.1145/362384.362685
-[^4]: E. F. Codd, "Further Normalization of the Data Base Relational Model", 1971. https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1971b-further-normalization-of-the-data-base-relational-model/
+[^4]: E. F. Codd, "Further Normalization of the Data Base Relational Model", 1971. https://apollo.inf.upol.cz/~urbanec/teaching/2021/data2/files/codd2.pdf
 [^5]: "When to Denormalize: Performance vs Integrity Trade-offs", kindatechnical.com. https://www.kindatechnical.com/postgresql/when-to-denormalize-performance-vs-integrity-trade-offs.html
 [^6]: "Denormalization in Databases: When and How to Use It", DataCamp, 2024. https://www.datacamp.com/tutorial/denormalization
 [^7]: Sandip Gangdhar, "Understanding Amazon DynamoDB latency", AWS Database Blog, April 2023. https://aws.amazon.com/blogs/database/understanding-amazon-dynamodb-latency/

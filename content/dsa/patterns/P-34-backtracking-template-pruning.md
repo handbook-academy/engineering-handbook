@@ -128,15 +128,15 @@ Two structural observations follow from the table. The first three rows share th
 
 [^2]: Stanford CS106B Lecture 11, "Recursive Backtracking and Enumeration." https://web.stanford.edu/class/cs106b/lectures/11-backtracking1/
 
-[^3]: walkccc, "LeetCode 39." https://walkccc.me/LeetCode/problems/0039/
+[^3]: walkccc, "LeetCode 39." https://walkccc.me/LeetCode/problems/39/
 
-[^4]: walkccc, "LeetCode 51." https://walkccc.me/LeetCode/problems/0051/
+[^4]: walkccc, "LeetCode 51." https://walkccc.me/LeetCode/problems/51/
 
-[^5]: walkccc, "LeetCode 79." https://walkccc.me/LeetCode/problems/0079/
+[^5]: walkccc, "LeetCode 79." https://walkccc.me/LeetCode/problems/79/
 
-[^6]: walkccc, "LeetCode 78." https://walkccc.me/LeetCode/problems/0078/
+[^6]: walkccc, "LeetCode 78." https://walkccc.me/LeetCode/problems/78/
 
-[^7]: walkccc, "LeetCode 46." https://walkccc.me/LeetCode/problems/0046/
+[^7]: walkccc, "LeetCode 46." https://walkccc.me/LeetCode/problems/46/
 
 [^8]: Skiena, *The Algorithm Design Manual*, 3rd ed., Springer, 2020, §9.1.
 

@@ -551,7 +551,7 @@ A: Orchestration provides a single observable state machine where you can see ex
 
 [^16]: Mastercard, "Mastercard Switching explained". https://www.mastercard.com/eea/switching-services/our-technology/transaction.html
 
-[^17]: Plasma Learn, "What Happens Between Tapping Your Card and the Merchant Getting Paid?". https://www.plasma.to/learn/payment-settlement-process
+[^17]: Stripe, "How card payment processing and settlement works". https://stripe.com/resources/more/credit-card-payment-authorization-and-transaction-settlement-process
 
 [^18]: Stripe, "A primer on machine learning for fraud detection", last updated Dec 15 2021. https://stripe.com/guides/primer-on-machine-learning-for-fraud-protection
 

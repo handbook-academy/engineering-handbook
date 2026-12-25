@@ -167,9 +167,9 @@ The most reliable check that you've got the architecture right is to kill the pr
 
 [^1]: Letta, "Memory blocks (core memory)," Letta Docs, accessed June 2026. https://docs.letta.com/guides/core-concepts/memory/memory-blocks
 
-[^2]: LangChain, "Checkpointing: state persistence, crash recovery, and time-travel debugging in LangGraph," LangGraph docs, March 2026. https://langchain-ai-langgraph-40.mintlify.app/concepts/checkpointing
+[^2]: LangChain, "Persistence," LangGraph documentation. https://docs.langchain.com/oss/python/langgraph/persistence
 
-[^3]: LangChain, "Memory: short-term and long-term memory in LangGraph agents," LangGraph docs, March 2026. https://langchain-ai-langgraph-40.mintlify.app/guides/memory
+[^3]: LangChain, "Memory overview," LangGraph documentation. https://docs.langchain.com/oss/python/concepts/memory
 
 [^4]: Chhikara, Khant, Aryan, Singh, Yadav, "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory," arXiv:2504.19413, April 2025. https://arxiv.org/abs/2504.19413
 
