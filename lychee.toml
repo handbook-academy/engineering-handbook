@@ -1,4 +1,7 @@
 cache = true
+max_cache_age = "7d"
+# Reuse successes on retries, but make a fresh request for server errors.
+cache_exclude_status = "500.."
 verbose = "info"
 no_progress = false
 
@@ -70,5 +73,5 @@ request_interval = "1s"
 # This blog is cited across the AI Engineering chapters. Space out the
 # requests to avoid bursts of 5xx responses on concurrent redirects.
 [hosts."tianpan.co"]
-concurrency = 1
-request_interval = "1s"
+concurrency = 4
+request_interval = "500ms"
