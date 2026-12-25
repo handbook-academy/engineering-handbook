@@ -66,3 +66,9 @@ include_mail = false
 [hosts."api.crossref.org"]
 concurrency = 1
 request_interval = "1s"
+
+# This blog is cited across the AI Engineering chapters. Space out the
+# requests to avoid bursts of 5xx responses on concurrent redirects.
+[hosts."tianpan.co"]
+concurrency = 1
+request_interval = "1s"
