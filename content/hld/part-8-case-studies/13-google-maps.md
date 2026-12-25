@@ -547,7 +547,7 @@ A: Pre-render zoom levels 0-14 (high reuse across users, ~268M tiles). Render z1
 
 [^6]: Mapbox Engineering, "More efficient offline map tiles (up to 40% smaller in v2)". https://www.mapbox.com/blog/more-efficient-offline-map-tiles-save-up-to-40-storage-space
 
-[^7]: Abhinav Ralhan et al., "A* and Dijkstra performance comparison on OSM". https://jaeds.uitm.edu.my/index.php/jaeds/article/view/94
+[^7]: Bast et al., "Route Planning in Transportation Networks," Table 1, continental road network benchmarks. https://www.microsoft.com/en-us/research/wp-content/uploads/2014/01/MSR-TR-2014-4.pdf
 
 [^8]: arXiv 1812.07441, "Fast A* on Road Networks Using a Scalable Separator-Based Heuristic". https://arxiv.org/abs/1812.07441v2
 

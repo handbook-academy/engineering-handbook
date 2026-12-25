@@ -522,7 +522,7 @@ A: The Better Online Ticket Sales Act of 2016 makes it a federal offense to circ
 
 [^9]: Martin Kleppmann, "How to do distributed locking", 2016-02-08. http://www.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html
 
-[^10]: Apache ZooKeeper Project, "ZooKeeper Recipes - Locks". https://zookeeper.apache.org/doc/current/recipes.html
+[^10]: Apache ZooKeeper Project, "ZooKeeper Recipes - Locks". https://zookeeper.apache.org/doc/r3.9.3/recipes.html
 
 [^11]: etcd, "Performance", etcd documentation v3.5. https://etcd.io/docs/v3.5/op-guide/performance/
 

@@ -127,7 +127,7 @@ The reranker market shifts every quarter, so treat any specific recommendation a
 
 Voyage's longer context window matters more than it looks. A 4K-token cap means you either truncate documents that exceed it (potentially losing the relevant span) or chunk them and rerank chunks separately (extra complexity). For long PDFs, transcripts, or code files, the 32K window is the bigger lever than a benchmark point or two.
 
-The latency budget for a 110M-parameter cross-encoder on a single T4 GPU is roughly 45 to 65 ms for 20 candidates, climbing to 100 to 300 ms on CPU.[^16] Managed APIs sit around 50 to 100 ms p50.[^17] In an 800 ms total RAG budget, that's livable. In a 200 ms budget, you skip the reranker and accept the recall hit, or you run a smaller distilled model.
+A cross-encoder scores each query and candidate together.[^16] Benchmark the time to rerank your top 20 candidates on the hardware you plan to serve on. Include tokenization and the wait for a batch. Managed APIs sit around 50 to 100 ms p50.[^17] In an 800 ms total RAG budget, that's livable. In a 200 ms budget, you skip the reranker and accept the recall hit, or you run a smaller distilled model.
 
 ## The LLM-reranker temptation
 
@@ -169,5 +169,5 @@ At architecture scale, [RAG Pipelines](../../hld/part-9-ai-ml-system-design/01-r
 [^13]: Muratbekova, U., "Best Reranker for RAG: We tested the top models," Agentset Blog, November 7, 2025. https://agentset.ai/blog/best-reranker
 [^14]: Voyage AI, "Pricing," docs.voyageai.com, accessed June 2026. https://docs.voyageai.com/docs/pricing
 [^15]: BAAI, "bge-reranker-v2-m3 model card," HuggingFace, March 2024. https://huggingface.co/BAAI/bge-reranker-v2-m3
-[^16]: Mark, "PyTorch RAG Architecture: 4-Component Latency Budgets for Production," Markaicode, May 2026. https://markaicode.com/architecture/pytorch-rag-architecture/
+[^16]: Sentence Transformers, "Cross-Encoder Usage," on the cost of scoring query-document pairs. https://sbert.net/docs/cross_encoder/usage/usage.html
 [^17]: Mark, "Scalable Hybrid Retrieval Architecture: Production System Design for High Traffic [2026]," Markaicode, May 2026. https://markaicode.com/architecture/scalable-hybrid-retrieval-architecture/

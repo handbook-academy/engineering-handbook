@@ -136,6 +136,6 @@ The single most important row is the subtree-aggregate row. Postorder is the uni
 
 [^3]: Sedgewick and Wayne, *Algorithms*, 4th ed., §3.2. https://algs4.cs.princeton.edu/32bst/
 
-[^4]: walkccc, "LeetCode 173." https://walkccc.me/LeetCode/problems/0173/
+[^4]: walkccc, "LeetCode 173." https://walkccc.me/LeetCode/problems/173/
 
-[^5]: walkccc, "LeetCode 124." https://walkccc.me/LeetCode/problems/0124/. walkccc, "LeetCode 543." https://walkccc.me/LeetCode/problems/0543/
+[^5]: walkccc, "LeetCode 124." https://walkccc.me/LeetCode/problems/124/. walkccc, "LeetCode 543." https://walkccc.me/LeetCode/problems/543/

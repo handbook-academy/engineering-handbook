@@ -152,7 +152,7 @@ flowchart TD
 
 *A topic exchange routes by wildcard pattern; one message fans out to multiple queues without duplication logic in the producer.*
 
-Modern RabbitMQ (3.8+) provides **quorum queues** built on Raft, replacing the deprecated mirrored-queue feature with clear failure semantics[^12]. However, RabbitMQ throughput (tens of thousands msgs/sec per queue) is an order of magnitude below Kafka (hundreds of thousands per partition)[^13]. It is a broker, not a log: once acknowledged, messages are gone. No replay.
+Modern RabbitMQ (3.8+) provides **quorum queues** built on Raft, replacing the deprecated mirrored-queue feature with clear failure semantics[^12]. A quorum queue removes a message once a consumer acknowledges it. If consumers need to replay earlier messages, compare RabbitMQ Streams with Kafka. Both retain a log and let consumers choose a starting offset[^13].
 
 Use RabbitMQ when you need rich routing (topic/fanout/headers), low-latency task distribution, or RPC-style request/reply patterns. Use Kafka when you need a durable, replayable event log.
 
@@ -377,7 +377,7 @@ The partition key determines ordering scope. Per-user ordering means `user_id` a
 [^10]: Apache Kafka, "Tiered Storage Operations". https://kafka.apache.org/39/operations/tiered-storage/
 [^11]: RabbitMQ, "Exchanges". https://www.rabbitmq.com/docs/exchanges
 [^12]: RabbitMQ, "Quorum Queues". https://www.rabbitmq.com/docs/quorum-queues
-[^13]: Quix, "Redpanda vs Kafka". https://quix.io/blog/redpanda-vs-kafka-comparison
+[^13]: RabbitMQ, "RabbitMQ vs. Apache Kafka". https://www.rabbitmq.com/docs/compare/kafka
 [^14]: AWS, "Amazon SQS high throughput FIFO queues". https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/high-throughput-fifo.html
 [^15]: AWS, "Amazon Kinesis Data Streams: working with streams and shards". https://docs.aws.amazon.com/streams/latest/dev/working-with-streams.html
 [^16]: AWS, "Amazon SQS visibility timeout". https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html

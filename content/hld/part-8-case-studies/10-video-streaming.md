@@ -532,7 +532,7 @@ A: A long video is split into N segments (e.g., 60 one-minute chunks) and each s
 
 [^9]: Geisendorfer et al., "tus resumable upload protocol v1.0.0", March 2016. https://github.com/tus/tus-resumable-upload-protocol/blob/main/protocol.md
 
-[^10]: Jaiswal, "Video Transcoding Pipeline Design" (industry analysis on chunked-parallel encoding at YouTube/Twitch scale). https://sujeet.pro/articles/video-transcoding-pipeline
+[^10]: Jaiswal, "Video Transcoding Pipeline Design" (industry analysis on chunked-parallel encoding at YouTube/Twitch scale). https://projects.sujeet.pro/legacy-personal-site/v5/articles/video-transcoding-pipeline
 
 [^11]: Pantos and May (Eds.), "HTTP Live Streaming", RFC 8216, Independent Submission, August 2017. https://tools.ietf.org/html/rfc8216
 

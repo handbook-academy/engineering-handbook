@@ -114,7 +114,7 @@ LC 215 (Kth Largest) deliberately is not on this list. Full sort wastes work whe
 
 [^2]: Sedgewick and Wayne, *Algorithms*, 4th ed., §2.3. https://algs4.cs.princeton.edu/23quicksort/
 
-[^3]: Bentley and McIlroy, "Engineering a Sort Function," *Software: Practice and Experience* 23(11) (1993): 1249–1265. https://www.cs.dartmouth.edu/~doug/source.html
+[^3]: Bentley and McIlroy, "Engineering a Sort Function," *Software: Practice and Experience* 23(11) (1993): 1249–1265. https://onlinelibrary.wiley.com/doi/10.1002/spe.4380231105
 
 [^4]: Musser, "Introspective Sorting and Selection Algorithms," *Software: Practice and Experience* 27(8) (1997): 983–993.
 

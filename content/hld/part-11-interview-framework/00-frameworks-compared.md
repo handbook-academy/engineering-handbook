@@ -90,7 +90,7 @@ flowchart LR
 
 **Alex Xu 4-step (ByteByteGo).** The most widely recognized framework: (1) Understand the problem and establish design scope (3 to 10 min), (2) Propose high-level design and get buy-in (10 to 15 min), (3) Design deep dive (10 to 25 min), (4) Wrap up (3 to 5 min)[^4]. The distinctive feature: four steps is the limit of what most candidates recall under stress. The weakness: no explicit API or data-model step.
 
-**Grokking 6-step (Arslan Ahmad).** The most time-boxed framework: Clarify (0 to 5 min), Estimate (5 to 10 min), APIs (10 to 15 min), High-level design (15 to 25 min), Deep dive (25 to 40 min), Scale and trade-offs (40 to 45 min)[^8]. The distinctive feature: every step has a start-minute and end-minute. The weakness: the 5-minute estimation slot is tight for scale-heavy problems.
+**Grokking 6-step (adapted from Arslan Ahmad).** Ahmad’s guide gives the data model its own step.[^8] For this 45-minute practice plan, fold it into the high-level design. Clarify requirements (0 to 5 min), estimate scale (5 to 10 min), define APIs (10 to 15 min), sketch the data model and architecture (15 to 25 min), dive deep (25 to 40 min), then discuss bottlenecks and trade-offs (40 to 45 min). The 5-minute estimation slot can be tight for scale-heavy problems.
 
 **interviewing.io 3-step (Kevin Landucci).** The shortest framework: (1) Requirements, (2) Data Types / API / Scale, (3) Design[^3]. Deliberately refuses to specify time budgets. The distinctive feature: each step has typed inputs and outputs, enabling isolated practice. The weakness: three steps is too coarse for candidates who need cadence awareness.
 
@@ -258,7 +258,7 @@ The meta-lesson: the framework that works is the one you practice until it disap
 - [Alex Xu: A Framework For System Design Interviews (ByteByteGo)](https://bytebytego.com/courses/system-design-interview/a-framework-for-system-design-interviews) - The 4-step framework in its primary source with worked examples; the most widely recognized by FAANG interviewers.
 - [Lewis Lin: Intro to the PEDALS Method](https://lewis-lin.com/posts/pedals-method/) - The primary source for PEDALS; short and direct, with cross-role applicability for PM/TPM candidates.
 - [interviewing.io: A 3-Step Framework for System Design](https://interviewing.io/guides/system-design-interview/part-three) - Kevin Landucci's input-output framing; strongest on teaching principles over memorization.
-- [Grokking System Design Interview Guide](https://www.grokkingsystemdesign.com/system-design-interview-guide) - Arslan Ahmad's 6-step with the most explicit 45-minute time box and a 10-mistakes taxonomy.
+- [Grokking System Design Interview Guide](https://arslan-ahmad.medium.com/the-complete-system-design-interview-guide-for-2027-85a1ab94ace7) - Arslan Ahmad’s seven-step walkthrough, including a worked URL shortener example.
 - [Hello Interview: What is Expected at Each Level](https://www.hellointerview.com/blog/the-system-design-interview-what-is-expected-at-each-level) - The breadth/depth/proactiveness matrix across mid-level to staff+; essential for calibrating ambition.
 - [Jackson Gabbard: Architecture and Systems Design Interviews](https://jg.gg/2016/07/31/architecture-and-systems-design-interview/) - Ex-Meta Staff engineer's long-form essay on what interviewers actually look for; the single best piece on interview mindset.
 - [Exponent: Meta System Design Interview 2026 Guide](https://www.tryexponent.com/blog/meta-system-design-interview) - The clearest account of how Meta's 45-minute system design round works and why disorganized delivery is the top failure signal.
@@ -314,4 +314,4 @@ The meta-lesson: the framework that works is the one you practice until it disap
 [^5]: Evan King, Hello Interview. "The System Design Interview: What is Expected at Each Level." https://www.hellointerview.com/blog/the-system-design-interview-what-is-expected-at-each-level
 [^6]: Fahim ul Haq, Educative.io. "The RESHADED Approach for System Design" (Grokking Modern System Design Interview). https://www.educative.io/courses/grokking-the-system-design-interview/the-reshaded-approach-for-system-design
 [^7]: Lewis C. Lin. "Intro the PEDALS Method Framework for System Design." 22 September 2020. https://lewis-lin.com/posts/pedals-method/
-[^8]: Arslan Ahmad, Design Gurus. "The Complete System Design Interview Guide (2026)." https://www.grokkingsystemdesign.com/system-design-interview-guide
+[^8]: Arslan Ahmad, "The Complete System Design Interview Guide for 2027," November 2026. https://arslan-ahmad.medium.com/the-complete-system-design-interview-guide-for-2027-85a1ab94ace7

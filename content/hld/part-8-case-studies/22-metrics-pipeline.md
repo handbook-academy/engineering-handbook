@@ -603,7 +603,7 @@ A: 20x reduction. A 15-second interval produces 20 samples per 5-minute window; 
 
 [^18]: Cortex architecture - distributors, ingesters, queriers, store gateway, compactor. https://cortexmetrics.io/docs/architecture/
 
-[^19]: Database of Databases, "Beringei" (Gorilla open-source). https://dbdb.io/db/beringei
+[^19]: Facebook, "Beringei," archived source repository for the Gorilla time series storage engine. https://github.com/facebookarchive/beringei
 
 [^20]: dgryski/go-tsz - Gorilla time-series compression reference implementation. https://github.com/dgryski/go-tsz
 

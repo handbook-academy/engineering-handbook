@@ -413,8 +413,8 @@ Trade-off accepted: ColBERT's late interaction (0.5 ms/candidate) is 100x cheape
 
 ## Further Reading
 
-- [The Anatomy of a Large-Scale Hypertextual Web Search Engine (Brin and Page, 1998)](http://infolab.stanford.edu/~backrub/google.html). The original Google paper describing PageRank, the inverted index, and the crawler; still the best first read for search architecture.
-- [Introduction to Information Retrieval (Manning, Raghavan, Schutze)](https://nlp.stanford.edu/IR-book/). The Stanford textbook covering BM25 derivation, inverted indexes, and classical ranking from first principles.
+- [The Anatomy of a Large-Scale Hypertextual Web Search Engine (Brin and Page, 1998)](https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/). The original Google paper describes PageRank, the inverted index, and the crawler.
+- [Introduction to Information Retrieval (Manning, Raghavan, Schutze)](https://www.cambridge.org/highereducation/books/introduction-to-information-retrieval/669D108D20F556C5C30957D63B5AB65C). The Stanford textbook covering BM25 derivation, inverted indexes, and classical ranking from first principles.
 - [Passage Re-ranking with BERT (Nogueira and Cho, 2019)](https://arxiv.org/abs/1901.04085). The canonical neural re-ranker paper showing BERT on top-1000 BM25 candidates achieves state-of-the-art on MS MARCO.
 - [ColBERT: Late Interaction over BERT (Khattab and Zaharia, SIGIR 2020)](https://arxiv.org/abs/2004.12832). How to get BERT-quality ranking at 100x lower latency by precomputing document embeddings.
 - [Large-scale Incremental Processing Using Distributed Transactions (Peng and Dabek, OSDI 2010)](https://research.google/pubs/large-scale-incremental-processing-using-distributed-transactions-and-notifications/). The Percolator paper that enabled Google's Caffeine real-time indexing.
@@ -513,13 +513,13 @@ A: LambdaMART is a gradient-boosted decision tree model that directly optimizes 
 
 [^5]: Peng, D. and Dabek, F. "Large-scale Incremental Processing Using Distributed Transactions and Notifications" (Percolator/Caffeine, OSDI 2010). https://research.google/pubs/large-scale-incremental-processing-using-distributed-transactions-and-notifications/
 
-[^6]: Brin, S. and Page, L. "The Anatomy of a Large-Scale Hypertextual Web Search Engine" (1998). http://infolab.stanford.edu/~backrub/google.html
+[^6]: Brin, S. and Page, L. "The Anatomy of a Large-Scale Hypertextual Web Search Engine" (1998). https://research.google/pubs/the-anatomy-of-a-large-scale-hypertextual-web-search-engine/
 
 [^7]: Dean, J. and Barroso, L.A. "The Tail at Scale" (Communications of the ACM, Feb 2013). https://research.google/pubs/the-tail-at-scale/
 
 [^8]: Wikipedia, "Okapi BM25" (covers Robertson/Sparck Jones history and formula). https://en.wikipedia.org/wiki/Okapi_BM25
 
-[^9]: Stanford NLP IR Book, "Okapi BM25: A non-binary model". https://www-nlp.stanford.edu/IR-book/html/htmledition/okapi-bm25-a-non-binary-model-1.html
+[^9]: Manning, Raghavan and Schütze, "Probabilistic information retrieval," section 11.4.3 on Okapi BM25. https://www.cambridge.org/highereducation/books/introduction-to-information-retrieval/669D108D20F556C5C30957D63B5AB65C/probabilistic-information-retrieval/0E337B1EA972BA96A22DBA333072EE55
 
 [^10]: Wikipedia, "Google Penguin". https://en.wikipedia.org/wiki/Google_Penguin
 
