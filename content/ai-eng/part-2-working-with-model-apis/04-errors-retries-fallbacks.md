@@ -192,7 +192,7 @@ The error envelope you actually need to log on every failure is the HTTP status 
 
 [^2]: Marc Brooker, "Exponential Backoff And Jitter", AWS Architecture Blog, March 2015 (updated May 2023). https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/
 
-[^3]: OpenAI Python SDK, "Retries" documentation, generated from openai/openai-python (March 2026 commit). https://openai-openai-python-73.mintlify.app/concepts/retries
+[^3]: OpenAI Python SDK, "Retries" in the official README. https://github.com/openai/openai-python#retries
 
 [^4]: Anthropic Support, "Our approach to rate limits for the Claude API", accessed June 2026. https://support.anthropic.com/en/articles/8243635-our-approach-to-api-rate-limits
 

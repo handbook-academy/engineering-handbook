@@ -363,7 +363,7 @@ Consider: How many fields per product need analysis (title, description, brand, 
 - [Practical BM25 Part 2: The BM25 Algorithm and its Variables](https://www.elastic.co/blog/practical-bm25-part-2-the-bm25-algorithm-and-its-variables) - The clearest applied explanation of k1 and b with runnable examples; read this before tuning relevance.
 - [The technology behind GitHub's new code search](https://github.blog/engineering/the-technology-behind-githubs-new-code-search/) - The best public writeup of a custom search engine at hyperscale; essential reading for understanding when to leave Elasticsearch.
 - [Elasticsearch: Size your shards](https://www.elastic.co/guide/en/elasticsearch/reference/current/size-your-shards.html) - Current Elastic sizing guidance with the 10-50 GB and 200M-doc rules; bookmark for capacity planning.
-- [Introduction to Information Retrieval (Manning, Raghavan, Schutze)](https://nlp.stanford.edu/IR-book/) - The foundational textbook on inverted indexes, tokenization, and scoring; free online.
+- [Introduction to Information Retrieval (Manning, Raghavan, Schutze)](https://www.cambridge.org/highereducation/books/introduction-to-information-retrieval/669D108D20F556C5C30957D63B5AB65C) - The textbook covers inverted indexes, tokenization, and scoring.
 - [Frame of Reference and Roaring Bitmaps](https://www.elastic.co/blog/frame-of-reference-and-roaring-bitmaps) - How Lucene compresses posting lists to a few bits per doc ID; explains why search is fast at the byte level.
 - [Search at Slack](https://slack.engineering/search-at-slack/) - Two-stage ranking with Solr plus learning-to-rank; a production case study of BM25 as first-stage retrieval.
 - [Elasticsearch is open source, again](https://www.elastic.co/blog/elasticsearch-is-open-source-again) - The 2024 AGPL addition; essential context for the ES vs OpenSearch licensing decision.
@@ -412,7 +412,7 @@ Consider: How many fields per product need analysis (title, description, brand, 
 [^1]: Elastic, "Practical BM25 Part 2: The BM25 Algorithm and its Variables", April 2018. https://www.elastic.co/blog/practical-bm25-part-2-the-bm25-algorithm-and-its-variables
 [^2]: Elastic, "Size your shards". https://www.elastic.co/guide/en/elasticsearch/reference/current/size-your-shards.html
 [^3]: Apache Lucene, "Lucene90PostingsFormat: PackedBlockSize is currently fixed as 128", Lucene 9.0 Javadoc. https://lucene.apache.org/core/9_0_0/core/org/apache/lucene/codecs/lucene90/Lucene90PostingsFormat.html
-[^4]: Manning, Raghavan, Schutze, "Introduction to Information Retrieval", Cambridge University Press 2008. https://nlp.stanford.edu/IR-book/
+[^4]: Manning, Raghavan, Schutze, "Introduction to Information Retrieval", Cambridge University Press 2008. https://www.cambridge.org/highereducation/books/introduction-to-information-retrieval/669D108D20F556C5C30957D63B5AB65C
 [^5]: Timothy Clem, "The technology behind GitHub's new code search", GitHub Blog, February 2023. https://github.blog/engineering/the-technology-behind-githubs-new-code-search/
 [^6]: Tromba, Gallagher, Liszka, "Search at Slack", Slack Engineering, February 2017 (updated June 2020). https://slack.engineering/search-at-slack/
 

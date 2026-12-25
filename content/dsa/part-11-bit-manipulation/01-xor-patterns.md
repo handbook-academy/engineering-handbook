@@ -277,8 +277,8 @@ LC 268 (Missing Number) and LC 389 (Find the Difference) are strong honorary ent
 
 [^3]: Donald E. Knuth, *The Art of Computer Programming, Volume 4A: Combinatorial Algorithms, Part 1*, Addison-Wesley, 2011, §7.1.3 ("Bitwise tricks and techniques").
 
-[^4]: walkccc.me LeetCode mirror, "137. Single Number II", verified 2026-05-20. Approach 1: per-bit count-mod-3, O(32 n). Approach 2: three-state ones/twos accumulator, O(n). [walkccc.me/LeetCode/problems/0137/](https://walkccc.me/LeetCode/problems/0137/).
+[^4]: walkccc.me LeetCode mirror, "137. Single Number II", verified 2026-05-20. Approach 1: per-bit count-mod-3, O(32 n). Approach 2: three-state ones/twos accumulator, O(n). [walkccc.me/LeetCode/problems/0137/](https://walkccc.me/LeetCode/problems/137/).
 
 [^5]: Wikipedia, "Two's complement", §"Why it works". The carry-propagation argument for `-x = ~x + 1` and the resulting `x & -x` idiom. [en.wikipedia.org/wiki/Two%27s_complement](https://en.wikipedia.org/wiki/Two%27s_complement).
 
-[^6]: walkccc.me LeetCode mirror, "260. Single Number III", verified 2026-05-20. XOR-of-all + lowest-set-bit partition into two LC-136-shaped buckets. [walkccc.me/LeetCode/problems/0260/](https://walkccc.me/LeetCode/problems/0260/).
+[^6]: walkccc.me LeetCode mirror, "260. Single Number III", verified 2026-05-20. XOR-of-all + lowest-set-bit partition into two LC-136-shaped buckets. [walkccc.me/LeetCode/problems/0260/](https://walkccc.me/LeetCode/problems/260/).

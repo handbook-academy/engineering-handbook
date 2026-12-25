@@ -241,7 +241,7 @@ The cooldown-queue half of the spine reappears in [Dijkstra's shortest path](../
 
 [^1]: Cormen, Leiserson, Rivest, Stein, *Introduction to Algorithms*, 4th ed., MIT Press, 2022, Chapter 16 §16.1 "An activity-selection problem," Theorem 16.1 (greedy choice yields optimal activity-selection).
 
-[^2]: walkccc, "621. Task Scheduler" LeetCode solutions mirror, accessed 2026-05-20. <https://walkccc.me/LeetCode/problems/0621/>.
+[^2]: walkccc, "621. Task Scheduler" LeetCode solutions mirror, accessed 2026-05-20. <https://walkccc.me/LeetCode/problems/621/>.
 
 [^3]: AlgoMaster, "Reorganize String" tutorial, accessed 2026-05-20. <https://algomaster.io/learn/dsa/reorganize-string>.
 

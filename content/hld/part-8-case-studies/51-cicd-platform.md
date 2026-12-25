@@ -227,7 +227,7 @@ stateDiagram-v2
 
 At 5 PB/day of raw artifact I/O, naive per-run storage is economically impossible. Content-addressed storage (CAS) keys blobs by SHA-256 of their content. Before uploading, the client HEADs the blob hash; if present, the upload is skipped and the manifest points at the existing object[^1].
 
-Bazel's Remote Build Execution protocol formalizes this with two maps: an Action Cache (action-hash to ActionResult) and a CAS (blob-hash to bytes)[^1]. Dagger's engine cache uses the same shape over BuildKit[^4]. Typical savings: 5-10x deduplication on real workloads because release binaries, container layers, and dependency tarballs repeat across runs[^1][^4].
+Bazel's Remote Build Execution protocol formalizes this with two maps: an Action Cache (action-hash to ActionResult) and a CAS (blob-hash to bytes)[^1]. Dagger also caches function results. Mark functions with side effects, such as deployments, so a cache hit cannot skip a required action[^4]. Typical savings: 5-10x deduplication on real workloads because release binaries, container layers, and dependency tarballs repeat across runs[^1][^4].
 
 **Dependency cache** is a related layer keyed by `hash(package-lock.json)` or a user-supplied key. It is LRU-scoped per branch to prevent cache poisoning from fork PRs. Main-branch and release branches have a separate write-restricted scope; PRs from forks get read-only access[^8].
 
@@ -522,7 +522,7 @@ A: Sprint cycles concentrate 8-10x normal load at Monday 9 AM UTC. Mitigation: p
 
 [^3]: Fernando Lucktemberg, "Security Tradeoffs for Agentic Workloads: Firecracker vs Docker", 2026. https://nextkicklabs.substack.com/p/firecracker-vs-docker-security-tradeoffs
 
-[^4]: Dagger, "Built-In Caching" (layer, volume, and function-call caching over BuildKit). https://docs.dagger.io/features/caching
+[^4]: Dagger, "Cache control for modules". https://dagger.io/blog/cache-control-for-modules/
 
 [^5]: Christian Bruckmayer (Shopify), "Keeping Developers Happy with a Fast CI", Feb 2021. https://www.shopify.engineering/faster-shopify-ci
 
