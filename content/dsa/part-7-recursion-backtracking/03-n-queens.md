@@ -270,7 +270,7 @@ LC 51 is the chapter's signature problem (★) and the one the widget animates. 
 
 [^4]: Niklaus Wirth, *Algorithms and Data Structures* (1976/2004 update), Oberon edition, ETH Zürich. The "Eight Queens Problem" section presents the bitmask + shift formulation that this chapter's reference uses. <https://people.inf.ethz.ch/wirth/AD.pdf>
 
-[^5]: P.-Y. Chen, "LeetCode Solutions: 51. N-Queens", walkccc.me, 2024-2026. Verified C++/Java/Python implementations with the bitmask + shift formulation; cites the `O(n · n!)` time bound. <https://walkccc.me/LeetCode/problems/0051/>
+[^5]: P.-Y. Chen, "LeetCode Solutions: 51. N-Queens", walkccc.me, 2024-2026. The C++, Java and Python solutions use bitmasks and shifts and give an `O(n · n!)` time bound. <https://walkccc.me/LeetCode/problems/51/>
 
 [^6]: "A319284: Number of nodes visited by the n-queens backtracking algorithm", On-Line Encyclopedia of Integer Sequences. Documents the exact node count as a function of `n`; the diagonal of the broader search-tree-size sequence. <https://oeis.org/A319284>
 

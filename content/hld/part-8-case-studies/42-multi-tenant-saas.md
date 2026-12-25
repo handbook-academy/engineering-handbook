@@ -552,7 +552,7 @@ A: Less than 0.01% per billing period. At $100M ARR, 0.01% is $10K/month. Nightl
 
 [^8]: PostgreSQL Documentation, 5.9 Row Security Policies. https://www.postgresql.org/docs/current/ddl-rowsecurity.html
 
-[^9]: AWS Prescriptive Guidance, Row-level security recommendations for SaaS on Postgres. https://docs.aws.amazon.com/prescriptive-guidance/latest/saas-multitenant-managed-postgresql/rls.html
+[^9]: AWS Database Blog, "Multi-tenant data isolation with PostgreSQL Row Level Security". https://aws.amazon.com/blogs/database/multi-tenant-data-isolation-with-postgresql-row-level-security/
 
 [^10]: AWS Guidance for Multi-Tenant Architectures. https://aws.amazon.com/solutions/guidance/multi-tenant-architectures-on-aws/
 

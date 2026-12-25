@@ -210,7 +210,7 @@ GPT Semantic Cache swept 0.6 to 0.9 in 0.05 steps on `all-MiniLM-L6-v2` (384 dim
 
 **The static-threshold trap:** A single threshold under-fits heterogeneous workloads. Sparse embedding spaces (conversational queries, 10th-NN distance ~0.38) tolerate thresholds around 0.75-0.78. Dense spaces (code, 10th-NN ~0.12) need 0.88-0.90[^5]. Production systems need per-category or per-tenant threshold overrides.
 
-**Drift detection:** Traffic mix shifts weekly. Re-calibrate on a rolling evaluation set. Alarm when production precision drops below the per-tenant SLO. Portkey reports ~99% user-rated accuracy across 250M+ cache requests at high-confidence thresholds (~0.95)[^8].
+**Drift detection:** Traffic mix shifts weekly. Re-calibrate on a rolling evaluation set. Alarm when production precision drops below the per-tenant SLO. For example, Portkey uses a default cosine similarity threshold of 0.95.[^8] Measure precision on your own traffic before adopting that value.
 
 ```mermaid
 flowchart TD
@@ -290,7 +290,7 @@ A critical engineering decision: the `cache_health_check` step compares the embe
 
 GPTCache exposes a `cache_skip` flag that lets callers force-miss based on request temperature: it skips cache entirely on `temperature >= 2` and softmax-samples in `(0, 2)`[^9]. This is the gateway-level enforcement of "which calls are cacheable."
 
-**Portkey** operates semantic caching as production middleware, reporting ~99% user-rated accuracy across 250M+ cache requests[^8]. One large food-delivery platform handling tens of millions of AI requests cut LLM spend by over $500K using Portkey's caching, routing, and fallbacks[^13].
+**Portkey** checks its semantic cache after an exact match misses. Its semantic comparison ignores the system prompt.[^8] If a prompt revision changes which answers are valid, rotate the cache namespace with the revision.
 
 **Provider-side prefix caching** (Anthropic, OpenAI, Gemini) is a complementary but distinct technique. Anthropic's prompt caching charges cache reads (hits and refreshes) at 0.1x the base input price (a 90% discount on reads), while the initial cache write costs 1.25x base input for a 5-minute TTL or 2x for a 1-hour TTL; the cache stores the KV-cache for identical prefixes, with a 5-minute default TTL[^14]. The minimum cacheable prefix is model-dependent: 4,096 tokens for Claude Opus 4.5 and newer Opus models (including Opus 4.7, 4.6, and Haiku 4.5), 2,048 tokens for Sonnet 4.6, and 1,024 tokens for Sonnet 4.5/4/3.7, Sonnet 4, and Opus 4.1/4[^14]. One Rails team reported dropping their monthly Claude bill from $42K to under $5K after enabling prefix caching on stable system prompts[^15]. OpenAI's automatic caching activates at 1,024+ token prefixes with up to 90% input cost reduction[^16]. Gemini offers explicit context caching via a dedicated API with configurable TTL[^17]. These are deterministic (zero false-positive risk) but only help when long prefixes are byte-identical across requests. A March 2026 regression silently reduced Anthropic's cache TTL from 1 hour to 5 minutes, causing cost inflation for users paying the 2x 1-hour write premium[^18].
 
@@ -431,7 +431,7 @@ Deploy 0.92. The higher hit rate at 0.85 is a trap: the false-positive cost exce
 - [Anthropic Prompt Caching Documentation](https://docs.claude.com/en/docs/build-with-claude/prompt-caching). Authoritative on `cache_control`, 5m vs 1h TTL, pre-warming, and the distinction between deterministic prefix caching and semantic caching.
 - [Redis 8 Billion-Vector Benchmark](https://redis.io/blog/searching-1-billion-vectors-with-redis-8/). End-to-end HNSW numbers at 1B scale with precision vs latency trade-off curves.
 - [Qdrant Multitenancy Guide](https://qdrant.tech/documentation/guides/multiple-partitions/). Payload-based vs collection-based isolation with performance notes for the per-tenant architecture decision.
-- [Portkey Semantic Caching Thresholds](https://portkey.ai/blog/semantic-caching-thresholds/). The AWS 0.99-to-0.75 sweep data and production monitoring patterns for threshold calibration.
+- [AWS semantic caching benchmark](https://aws.amazon.com/blogs/database/lower-cost-and-latency-for-ai-using-amazon-elasticache-as-a-semantic-cache-with-amazon-bedrock/). Table 1 compares cache hit rate, accuracy, cost and latency across similarity thresholds.
 - [HNSW Paper (Malkov and Yashunin, IEEE TPAMI 2020)](https://arxiv.org/abs/1603.09320). The original algorithm; read once before tuning M and ef_construction.
 
 ## Flashcards
@@ -510,7 +510,7 @@ A: Prefix caching is deterministic: it reuses KV-cache for byte-identical prompt
 
 [^1]: Regmi, S. and Pun, C. P. "GPT Semantic Cache: Reducing LLM Costs and Latency via Semantic Embedding Caching." arXiv:2411.05276v2, Dec 2024. https://arxiv.org/html/2411.05276v2
 
-[^2]: Sridhar, S. "Semantic caching thresholds and why they matter." Portkey blog, Apr 2026. https://portkey.ai/blog/semantic-caching-thresholds/
+[^2]: AWS Database Blog, "Lower cost and latency for AI using Amazon ElastiCache as a semantic cache with Amazon Bedrock." https://aws.amazon.com/blogs/database/lower-cost-and-latency-for-ai-using-amazon-elasticache-as-a-semantic-cache-with-amazon-bedrock/
 
 [^3]: OpenAI. "text-embedding-3-small model card." https://platform.openai.com/docs/models/text-embedding-3-small
 
@@ -522,7 +522,7 @@ A: Prefix caching is deterministic: it reuses KV-cache for byte-identical prompt
 
 [^7]: OpenAI. "Prompt Caching in the API." OpenAI blog, Oct 2024. https://openai.com/index/api-prompt-caching
 
-[^8]: Portkey. "Semantic Cache for Large Language Models." Portkey blog. https://portkey.ai/blog/reducing-llm-costs-and-latency-semantic-cache/
+[^8]: Portkey, "Cache (Simple & Semantic)," hit conditions and default threshold. https://portkey.ai/docs/aigw/product/ai-gateway/cache-simple-and-semantic
 
 [^9]: Zilliz. "GPTCache adapter.py and similarity_evaluation/distance.py source." https://github.com/zilliztech/GPTCache/blob/main/gptcache/adapter/adapter.py
 

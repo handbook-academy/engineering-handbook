@@ -455,7 +455,7 @@ Think about the sequence: API write, audit log, config publisher, CDN invalidati
 - [Pete Hodgson, "Feature Toggles (aka Feature Flags)"](https://martinfowler.com/articles/feature-toggles.html). The definitive taxonomy (release, experiment, ops, permission) and the implementation-pattern reference that every flag platform builds on.
 - [LaunchDarkly's Evolution from Polling to Streaming](https://launchdarkly.com/blog/launchdarklys-evolution-from-polling-to-streaming/). The canonical public retrospective on scaling a commercial flag platform, including the self-DDoS story and the move to personalised streams.
 - [AWS Case Study: LaunchDarkly and Kinesis](https://web.archive.org/web/20250126000138/https://aws.amazon.com/solutions/case-studies/launchdarkly-case-study/). Concrete numbers: 20T evals/day, 250 TB ingested/day, 99.999% availability target.
-- [Sujeet Jaiswal on Statsig SDK Architecture](https://sujeet.pro/articles/statsig-experimentation-overview). Dense third-party analysis of deterministic bucketing, DataAdapter pattern, and bootstrap initialisation.
+- [Sujeet Jaiswal on Statsig SDK Architecture](https://projects.sujeet.pro/legacy-personal-site/v5/articles/statsig-experimentation-overview). Dense third-party analysis of deterministic bucketing, DataAdapter pattern, and bootstrap initialisation.
 - [OpenFeature Specification](https://openfeature.dev/specification/). CNCF incubating vendor-neutral SDK spec; the emerging standard for portable flag evaluation.
 - [Netflix ABlaze: It's All A/Bout Testing](https://netflixtechblog.com/its-all-a-bout-testing-the-netflix-experimentation-platform-4e1ca458c15). Netflix's experimentation platform at 150K-450K RPS with stratified sampling and Cassandra-backed allocation.
 - [Deng, Xu, Kohavi, Walker, "Improving Sensitivity of Online Controlled Experiments" (WSDM 2013)](https://exp-platform.com/Documents/2013-02-CUPED-ImprovingSensitivityOfControlledExperiments.pdf). The CUPED paper that cut experiment duration in half at Microsoft, now standard across the industry.
@@ -541,7 +541,7 @@ A: A customer-deployed service that maintains one upstream SSE connection to the
 
 [^3]: Dawn Parzych, "LaunchDarkly's Evolution from Polling to Streaming", LaunchDarkly blog, 21 July 2020. https://launchdarkly.com/blog/launchdarklys-evolution-from-polling-to-streaming/
 
-[^4]: Sujeet Jaiswal, "Statsig Experimentation Platform: SDK Architecture and Rollouts". https://sujeet.pro/articles/statsig-experimentation-overview
+[^4]: Sujeet Jaiswal, "Statsig Experimentation Platform: SDK Architecture and Rollouts". https://projects.sujeet.pro/legacy-personal-site/v5/articles/statsig-experimentation-overview
 
 [^5]: LaunchDarkly docs, "LaunchDarkly architecture". https://launchdarkly.com/docs/home/getting-started/architecture
 
@@ -581,4 +581,4 @@ A: A customer-deployed service that maintains one upstream SSE connection to the
 
 [^23]: AlgoCademy, "Why Your Feature Flags Are Making Code Maintenance Harder". https://algocademy.com/blog/why-your-feature-flags-are-making-code-maintenance-harder/
 
-[^24]: Harness FME docs (formerly Split.io), ".NET SDK: older SDK versions and rule-based segments". https://help.split.io/hc/en-us/articles/360020240172--NET-SDK
+[^24]: OpenFeature, "Flag Evaluation API," requirements for returning the default value on errors. https://openfeature.dev/specification/sections/flag-evaluation/

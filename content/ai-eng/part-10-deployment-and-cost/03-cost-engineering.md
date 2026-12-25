@@ -174,7 +174,7 @@ The third: cost reductions that hurt quality aren't reductions. Routing threshol
 [^2]: OpenAI, "API pricing", June 2026, https://openai.com/api/pricing/
 [^3]: Google, "Gemini API pricing", June 2026, https://ai.google.dev/gemini-api/docs/pricing
 [^4]: Anthropic, "Message Batches API", official documentation, June 2026, https://docs.anthropic.com/en/docs/build-with-claude/batch-processing
-[^5]: Isaac Ong et al., "RouteLLM: Learning to Route LLMs from Preference Data", UC Berkeley Sky Computing Lab, July 2024, https://sky.cs.berkeley.edu/project/routellm/
+[^5]: Isaac Ong et al., "RouteLLM: Learning to Route LLMs with Preference Data", UC Berkeley Sky Computing Lab, July 2024, https://arxiv.org/abs/2406.18665
 [^6]: arXiv:2604.23577, "Closed-Loop LLM Routing with Conformal Cascading and Distillation Co-Optimization", April 2026, https://arxiv.org/abs/2604.23577
 [^7]: Eldar Kurtic et al., "Give Me BF16 or Give Me Death? Accuracy-Performance Trade-offs in LLM Quantization", arXiv:2411.02355, November 2024, https://arxiv.org/abs/2411.02355
 [^8]: Amazon Science, "Performance-Guided Knowledge Distillation for Efficient Text Classification", arXiv:2411.05045, November 2024, https://arxiv.org/abs/2411.05045

@@ -297,7 +297,7 @@ For two-string DPs where the state is `(prefix of A, prefix of B)` rather than `
 
 [^2]: Cormen, Leiserson, Rivest, Stein, *Introduction to Algorithms*, 4th ed., MIT Press, 2022, Chapter 14 (Dynamic Programming). Erickson, Jeff, *Algorithms*, §3.6 (Subset Sum), <https://jeffe.cs.illinois.edu/teaching/algorithms/book/03-dynprog.pdf>
 
-[^3]: walkccc, "416. Partition Equal Subset Sum," <https://walkccc.me/LeetCode/problems/0416/>.
+[^3]: walkccc, "416. Partition Equal Subset Sum," <https://walkccc.me/LeetCode/problems/416/>.
 
 [^4]: Wikipedia, "Knapsack problem," <https://en.wikipedia.org/wiki/Knapsack_problem>
 

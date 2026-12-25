@@ -300,7 +300,7 @@ Design the feature and serving stack for a fraud-detection model on a payments p
 - [Meet Michelangelo: Uber's ML Platform](https://www.uber.com/en-RS/blog/michelangelo-machine-learning-platform/) - the 2017 post that set the industry pattern; read alongside the 2020-era Palette follow-ups for scale numbers.
 - [KServe Architecture](https://kserve.github.io/website/docs/concepts/architecture) - control-plane vs data-plane split and deployment-mode tradeoffs (Knative scale-to-zero vs Standard HPA).
 - [NVIDIA Triton Batchers](https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/batcher.html) - dynamic batcher configuration and the `max_queue_delay_microseconds` knob that controls the latency-throughput tradeoff.
-- [BentoML Adaptive Batching](https://docs.bentoml.com/en/latest/get-started/adaptive-batching.html) - server-side dispatcher that continuously adjusts batch size and batch window based on real-time traffic patterns and processing time, bounded by `max_batch_size` and `max_latency_ms`.
+- [BentoML Adaptive Batching](https://docs.bentoml.org/en/latest/get-started/adaptive-batching.html) - server-side dispatcher that continuously adjusts batch size and batch window based on real-time traffic patterns and processing time, bounded by `max_batch_size` and `max_latency_ms`.
 - [Measuring Data Drift with PSI (Fiddler)](https://www.fiddler.ai/blog/measuring-data-drift-population-stability-index) - PSI formula, thresholds, and its equivalence to symmetrized KL divergence; the practitioner reference for drift alerting.
 
 ## Flashcards
@@ -351,7 +351,7 @@ Design the feature and serving stack for a fraud-detection model on a payments p
 [^6]: MLflow, "ML Model Registry" (MLflow 3.x documentation). https://mlflow.org/docs/latest/ml/model-registry/
 [^7]: NVIDIA, "Batchers - Triton Inference Server docs". https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/batcher.html
 [^8]: KServe, "System Architecture Overview". https://kserve.github.io/website/docs/concepts/architecture
-[^9]: BentoML, "Adaptive batching". https://docs.bentoml.com/en/latest/get-started/adaptive-batching.html
+[^9]: BentoML, "Adaptive batching". https://docs.bentoml.org/en/latest/get-started/adaptive-batching.html
 [^10]: Metricgate, "Shadow Deployment vs Canary Rollout", 2026. https://metricgate.com/blogs/shadow-deployment-vs-canary/
 [^11]: Murtuza Shergadwala, "Measuring Data Drift with the Population Stability Index (PSI)", Fiddler AI blog, 2022. https://www.fiddler.ai/blog/measuring-data-drift-population-stability-index
 [^12]: Swaroop Chitlur and Kornel Csernai, "Maintaining Machine Learning Model Accuracy Through Monitoring", DoorDash Engineering Blog, 2021-05-20. https://web.archive.org/web/20250226164316/https://careersatdoordash.com/blog/monitor-machine-learning-model-drift/

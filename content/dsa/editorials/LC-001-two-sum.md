@@ -175,6 +175,6 @@ Pass 1's dict comprehension overwrites earlier indices with later ones, so on `[
 
 [^3]: Sedgewick and Wayne, *Algorithms*, 4th ed., Addison-Wesley, 2011, §3.4. https://algs4.cs.princeton.edu/34hash/
 
-[^4]: walkccc, "LeetCode 0001." https://walkccc.me/LeetCode/problems/0001/
+[^4]: walkccc, "LeetCode 0001." https://walkccc.me/LeetCode/problems/1/
 
 [^5]: Cormen, Leiserson, Rivest, Stein, *Introduction to Algorithms*, 4th ed., MIT Press, 2022, Ch. 11.
