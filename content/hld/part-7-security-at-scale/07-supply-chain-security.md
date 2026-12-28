@@ -9,7 +9,7 @@ prerequisites:
   - 7.4-secrets-management
   - 6.5-deployment-strategies
 date_created: 2026-05-02
-date_updated: 2026-05-11
+date_updated: 2026-12-27
 tags:
   - deployment
 ---
@@ -201,7 +201,7 @@ Beyond admission, four cheap controls reduce dependency risk:
 
 1. **Lockfiles with hash verification.** `package-lock.json`, `poetry.lock`, `go.sum`, `Cargo.lock`. Pin exact transitive versions and content hashes. Reinstalling cannot silently substitute a different tarball.
 2. **SCA scanning.** Snyk, Dependabot, Renovate, and Semgrep SCA scan lockfiles against vulnerability feeds and open PRs automatically.
-3. **Registry allowlists.** Route all dependency fetches through an internal proxy (Artifactory, Nexus, GCP Artifact Registry). The resolver only sees internal packages, defeating dependency confusion [^6].
+3. **Registry allowlists.** Route all dependency fetches through an internal proxy (Artifactory, Nexus, GCP Artifact Registry, Depot Packages). A proxy that merges private and public packages behind one URL can still serve the attacker's higher version, so make sure private names win: once a name exists internally, the proxy should ignore public versions of it [^6][^14].
 4. **Egress filtering in CI.** Refuse outbound connections to arbitrary domains during build. This catches exfiltration payloads that phone home.
 
 ## Real-World Example
@@ -411,3 +411,4 @@ The break-glass path must exist, be documented, be audited, and be rare. If it f
 [^11]: SLSA v1.0 specification, "Security levels". https://slsa.dev/spec/v1.0/levels
 [^12]: sigstore/cosign README (Quick Start, verify flags). https://github.com/sigstore/cosign/blob/main/README.md
 [^13]: Google Cloud, "Binary Authorization documentation". https://cloud.google.com/binary-authorization/docs
+[^14]: Depot, "Package repositories" (dependency confusion protection on Virtual repositories). https://depot.dev/docs/packages/repositories
