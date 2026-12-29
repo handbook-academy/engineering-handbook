@@ -420,7 +420,7 @@ Trade-off accepted: The pre-filter is imperfect (some candidates will not match 
 - [Strava Engineering: Building the Global Heatmap (2017)](https://medium.com/strava-engineering/the-global-heatmap-now-6x-hotter-23fc01d301de). The Spark/Scala rewrite that processed 1.4T points; explains path rasterization and the shift from per-activity S3 GETs to bulk Parquet access.
 - [Strava Engineering: Rebuilding the Segment Leaderboards Infrastructure, Part 3](https://medium.com/strava-engineering/rebuilding-the-segment-leaderboards-infrastructure-part-3-design-of-the-new-system-39fdcf0d5eb4). The Kafka-backed event-stream design that decoupled leaderboard writes from accessory consumers.
 - [Strava: Keeping Segment Leaderboards Fair (2026)](https://stories.strava.com/articles/keeping-stravas-segment-leaderboards-fair-an-engineers-perspective). The rules+ML anti-cheat pipeline and the 14.85M-activity backfill across three sweeps.
-- [Wired UK: Strava heatmap a "clear risk" to security](https://www.wired.co.uk/article/strava-heat-maps-military-app-uk-warning-security). The MoD assessment and policy fallout from the 2018 incident.
+- [Wired UK: Strava heatmap a "clear risk" to security](https://www.wired.com/story/strava-heat-maps-military-app-uk-warning-security/). The MoD assessment and policy fallout from the 2018 incident.
 - [Uber H3 documentation](https://h3geo.org/docs/). Hierarchical hexagonal indexing: resolution tables, gridDisk, and the aperture-7 parent/child hierarchy used for the geospatial pre-filter.
 - [Newson and Krumm, "Hidden Markov Map Matching Through Noise and Sparseness" (SIGSPATIAL 2009)](https://www.microsoft.com/en-us/research/publication/hidden-markov-map-matching-noise-sparseness/). The canonical algorithm behind OSRM Match; relevant for snapping noisy GPS to road networks.
 - [Redis: Build a Real-Time Leaderboard with Sorted Sets](https://developer.redis.com/howtos/leaderboard/). ZADD/ZRANGE/ZRANK at O(log N); the pattern powering per-segment rankings.
@@ -503,7 +503,7 @@ A: The original C pipeline read one S3 object per activity, which became untenab
 
 [^2]: Jeff Pollard and Strava Platform team, "Rebuilding the Segment Leaderboards Infrastructure Part 3: Design of the New System" (Kafka-backed event stream), August 2018. https://medium.com/strava-engineering/rebuilding-the-segment-leaderboards-infrastructure-part-3-design-of-the-new-system-39fdcf0d5eb4 (archived: https://web.archive.org/web/20250120153738/https://medium.com/strava-engineering/rebuilding-the-segment-leaderboards-infrastructure-part-3-design-of-the-new-system-39fdcf0d5eb4)
 
-[^3]: Matt Burgess, "Strava's heatmap was a 'clear risk' to security, UK military warned", Wired UK, April 2018. https://www.wired.co.uk/article/strava-heat-maps-military-app-uk-warning-security
+[^3]: Matt Burgess, "Strava's heatmap was a 'clear risk' to security, UK military warned", Wired UK, April 2018. https://www.wired.com/story/strava-heat-maps-military-app-uk-warning-security/
 
 [^4]: James Wang (Strava), "Keeping Strava's Segment Leaderboards Fair: An Engineer's Perspective", March 2026. https://stories.strava.com/articles/keeping-stravas-segment-leaderboards-fair-an-engineers-perspective
 
