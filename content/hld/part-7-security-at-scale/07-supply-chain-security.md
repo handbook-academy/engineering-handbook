@@ -9,7 +9,7 @@ prerequisites:
   - 7.4-secrets-management
   - 6.5-deployment-strategies
 date_created: 2026-05-02
-date_updated: 2026-05-11
+date_updated: 2026-12-29
 tags:
   - deployment
 ---
@@ -201,7 +201,7 @@ Beyond admission, four cheap controls reduce dependency risk:
 
 1. **Lockfiles with hash verification.** `package-lock.json`, `poetry.lock`, `go.sum`, `Cargo.lock`. Pin exact transitive versions and content hashes. Reinstalling cannot silently substitute a different tarball.
 2. **SCA scanning.** Snyk, Dependabot, Renovate, and Semgrep SCA scan lockfiles against vulnerability feeds and open PRs automatically.
-3. **Registry allowlists.** Route all dependency fetches through an internal proxy (Artifactory, Nexus, GCP Artifact Registry). The resolver only sees internal packages, defeating dependency confusion [^6].
+3. **Registry allowlists.** Route dependency fetches through an internal proxy (Artifactory, Nexus, GCP Artifact Registry). A proxy that combines private and public registries can still return a higher-version public package with the same name. Enforce an explicit source policy: names reserved for private packages must resolve only from the trusted internal registry, with no public fallback [^6].
 4. **Egress filtering in CI.** Refuse outbound connections to arbitrary domains during build. This catches exfiltration payloads that phone home.
 
 ## Real-World Example
