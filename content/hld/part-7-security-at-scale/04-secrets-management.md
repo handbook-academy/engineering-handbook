@@ -315,7 +315,7 @@ Classify secrets by whether they can be dynamic (database credentials) or must b
 
 ## References
 
-[^1]: Wired, "Uber tried to cover up a hack that hit 57 million customers." https://www.wired.co.uk/article/uber-hack-dara-khosrowshahi-bloomberg
+[^1]: Wired, "Uber tried to cover up a hack that hit 57 million customers." https://www.wired.com/story/uber-hack-dara-khosrowshahi-bloomberg/
 [^2]: Kubernetes, "Good practices for Kubernetes Secrets." https://kubernetes.io/docs/concepts/security/secrets-good-practices/
 [^3]: NPR, "Uber Pays $148 Million Over Yearlong Cover-Up Of Data Breach." https://www.npr.org/2018/09/27/652119109/uber-pays-148-million-over-year-long-cover-up-of-data-breach
 [^4]: Rob Zuber (CircleCI CTO), "CircleCI incident report for January 4, 2023 security incident." https://circleci.com/blog/jan-4-2023-incident-report/
